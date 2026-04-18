@@ -2,6 +2,9 @@
 
 ### Dashboard Link : https://app.powerbi.com/links/P34E7vAaWp?ctid=91577f61-0170-494b-a390-0f33a2bb8755&pbi_source=linkShare
 
+## Dashboard Walkthrough
+[Watch the Dashboard Demo on YouTube](https://youtu.be/u26KUuPvMyg)
+
 ## Problem Statement
 
 This dashboard analyzes **retail sales data** to provide actionable insights on revenue, profit, quantity sold, product performance, and customer trends. Built using a proper **Star Schema data model**, it enables business stakeholders to slice and dice sales data across products, customers, promotions, and time dimensions.
@@ -460,4 +463,4 @@ Step 4: The "is not blank" condition on ALL other slicers
 - Power Query Editor (M Language)
 - DAX — CALCULATE, USERELATIONSHIP, CALENDARAUTO, SUM, ALL
 - Microsoft Excel (data source)
-- Data Modeling — Star Schema, Primary/Foreign Keys, Cardinality
+- Data Modeling — Star Schema, Primary/Foreign Keys, Cardinality#
